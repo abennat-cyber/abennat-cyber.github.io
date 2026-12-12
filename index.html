@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+  index.html
+  What: Minimal landing page of the Telecommand repository (originally served at abennat-cyber.github.io).
+  Why: The domain is registered with Tesla as the app's origin; this page simply
+  tells visitors what the site is. It loads no scripts and collects no data.
+-->
+<html lang="en">
+<head>
+  <!-- Basic metadata so the page renders correctly on phones and desktops. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telecommand – Botti Home Climate Tesla key host</title>
+  <!-- Inline styles keep the page self-contained (no external requests). -->
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; }
+    code { background: #f2f2f2; padding: 0 .25rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <!-- Heading: names the app this domain belongs to. -->
+  <h1>Telecommand</h1>
+  <!-- Subheading: the Tesla app this repository supports. -->
+  <h2>Botti Home Climate</h2>
+  <!-- Explanation: why the domain exists. -->
+  <p>This site hosts the public key for a personal Tesla Fleet API app that lets the
+  owner's assistant precondition his own car.</p>
+  <!-- Pointer to the key so it is easy to check that it is reachable. -->
+  <p>Public key: <code>/.well-known/appspecific/com.tesla.3p.public-key.pem</code></p>
+</body>
+</html>
